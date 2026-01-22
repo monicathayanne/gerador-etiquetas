@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Etiquetas CONTEC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         /* --- ESTILOS GERAIS --- */
         * { box-sizing: border-box; }
@@ -27,7 +28,7 @@
             display: flex;
             gap: 15px;
             align-items: flex-end;
-            border-top: 5px solid #1e266d;
+            border-top: 5px solid #d97706;
         }
         
         @media print { .painel-controle { display: none; } }
@@ -49,7 +50,7 @@
         }
 
         .btn-imprimir {
-            background-color: #1e266d;
+            background-color: #1e3a8a;
             color: white;
             border: none;
             padding: 10px 20px;
@@ -80,7 +81,7 @@
 
         /* --- ETIQUETA --- */
         .etiqueta {
-            border: 4px solid #1e266d; 
+            border: 4px solid #1e3a8a; 
             border-radius: 0; 
             padding: 6px; /* Um pouco mais de margem interna */
             display: flex;
@@ -125,7 +126,7 @@
             display: block;
             font-size: 12px;
             font-weight: bold;
-            color: #d69e2e;
+            color: #d97706;
             text-transform: uppercase;
             margin-bottom: 2px; /* Espaço entre label e valor */
         }
@@ -135,7 +136,7 @@
             display: block;
             font-size: 16px; 
             font-weight: bold;
-            color: #1e266d; 
+            color: #1e3a8a; 
             line-height: 1.3; /* Aumentei o espaçamento entre linhas do texto */
         }
 
@@ -159,14 +160,20 @@
 </head>
 <body>
 
+    <div style="width: 100%; max-width: 210mm; padding: 10px; display: flex;">
+    <a href="../index.html" style="text-decoration: none; color: #1e3a8a; font-weight: bold; display: flex; align-items: center; gap: 5px;">
+        <i class="fa-solid fa-arrow-left"></i> Voltar para o Portal
+    </a>
+</div>
+
     <div class="painel-controle">
         <div class="campo">
             <label>Pagar Até:</label>
-            <input type="text" id="inputData" value="20/10/2025" oninput="atualizar()">
+            <input type="text" id="inputData" placeholder="DD/MM/AAAA" oninput="atualizar()">
         </div>
         <div class="campo">
             <label>Documento:</label>
-            <input type="text" id="inputDoc" value="SIMPLES NACIONAL COM NOME MUITO GRANDE PARA TESTE" oninput="atualizar()" style="width: 300px;">
+            <input type="text" id="inputDoc" placeholder="Ex: SIMPLES NACIONAL" oninput="atualizar()" style="width: 300px;">
         </div>
         <div class="campo">
             <label>WhatsApp:</label>
